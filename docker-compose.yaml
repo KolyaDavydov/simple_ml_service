@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  health:
+    container_name: health_container
+    build: .
+    working_dir: /app
+    volumes:
+      - ./app:/app/app
+      - ./models:/app/models
+    ports:
+      - "7999:7999"
